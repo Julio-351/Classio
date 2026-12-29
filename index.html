@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-PT">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#101b3b">
+        <meta name="description" content="Classio — sistema de gestão escolar pessoal para alunos do ensino secundário em Portugal.">
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" href="logo.ico" type="image/x-icon">
+        <title>𝗖𝗹𝗮𝘀𝘀𝗶𝗼 — by Júlio Braga</title>
+    </head>
+
+    <body>
+        <div id="setupScreen" class="setup hidden">
+            <div class="card">
+                <div class="setup-logo">
+                    <div class="logo"><svg viewBox="0 0 48 48" role="img" aria-label="Símbolo Classio"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path fill="currentColor" d="M43 5H17L3 13v22l14 8h26V33H20l-7-4V19l7-4h23z" />
+                        </svg></div>
+                    <div><strong>Classio</strong><br><small class="muted">by Júlio Braga</small></div>
+                </div>
+                <h2>Vamos configurar a Classio</h2>
+                <p>Escolhe o teu percurso escolar para adaptar a gestão das classificações.</p>
+                <form id="setupForm">
+                    <div class="form-grid">
+                        <div class="field full"><label>Tipo de ensino</label><select id="setupMode">
+                                <option value="regular">Ensino regular</option>
+                                <option value="professional">Ensino profissional</option>
+                            </select></div>
+                        <div class="field"><label>Ano escolar</label><select id="setupYear">
+                                <option>10.º ano</option>
+                                <option>11.º ano</option>
+                                <option>12.º ano</option>
+                            </select></div>
+                        <div class="field"><label>Ano letivo</label><input id="setupSchoolYear" placeholder="2026/2027"
+                                value="2026/2027"></div>
+                        <div class="field full"><label>Curso (opcional)</label><input id="setupCourse"
+                                placeholder="Ex.: Ciências e Tecnologias"></div>
+                    </div>
+                    <div class="notice" style="margin-top:16px">Os dados ficam guardados neste navegador, neste dispositivo.
+                        Para manter uma cópia, utiliza a opção Exportar dados.</div>
+                    <div class="form-actions"><button class="btn primary" type="submit">Começar a utilizar</button></div>
+                </form>
+            </div>
+        </div>
+        <div id="app" class="app hidden">
+            <aside>
+                <div class="brand">
+                    <div class="logo"><svg viewBox="0 0 48 48" role="img" aria-label="Símbolo Classio"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path fill="currentColor" d="M43 5H17L3 13v22l14 8h26V33H20l-7-4V19l7-4h23z" />
+                        </svg></div>
+                    <div><strong>Classio</strong><small>by Júlio Braga</small></div>
+                </div>
+                <nav class="nav" id="sideNav">
+                    <button data-page="home" class="active">⌂ &nbsp; Visão geral</button><button data-page="subjects">▤
+                        &nbsp; Disciplinas</button><button data-page="grades">◫ &nbsp; Avaliações</button><button
+                        data-page="schedule">▦ &nbsp; Horário</button><button data-page="settings">⚙ &nbsp;
+                        Definições</button>
+                </nav>
+                <div class="side-note">Gestão escolar pessoal<br><span id="sideSchool"></span></div>
+            </aside>
+            <main class="main">
+                <header class="topbar">
+                    <h1 id="pageTitle">Visão geral</h1>
+                    <div class="top-meta" id="topMeta"></div>
+                </header>
+                <div class="content" id="pageContent"></div>
+            </main>
+        </div>
+        <nav class="mobile-nav" id="mobileNav">
+            <button data-page="home" class="active"><span>⌂</span>Início</button><button
+                data-page="subjects"><span>▤</span>Disciplinas</button><button
+                data-page="grades"><span>◫</span>Avaliações</button><button
+                data-page="schedule"><span>▦</span>Horário</button><button data-page="settings"><span>⚙</span>Mais</button>
+        </nav>
+        <div class="modal-backdrop" id="modalBackdrop">
+            <div class="modal" id="modal"></div>
+        </div>
+        <div class="toast" id="toast"></div>
+        <script src="script.js"></script>
+    </body>
+</html>
