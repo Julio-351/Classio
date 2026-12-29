@@ -1,7 +1,8 @@
-
 # CLASSIO by Júlio Braga
 
-**Classio** é uma aplicação web de gestão escolar pessoal, criada para ajudar os alunos a organizar as disciplinas, acompanhar as classificações e gerir o horário escolar.
+**Classio** é uma aplicação web de gestão escolar pessoal, desenvolvida para ajudar os alunos a organizar e acompanhar o seu percurso académico.
+
+🌐 **Acede à Classio:** https://classio.pages.dev
 
 ## Funcionalidades
 
@@ -10,27 +11,22 @@
 - Consulta das médias e classificações.
 - Organização do horário semanal.
 - Suporte para ensino regular e profissional.
-- Exportação e importação de dados em JSON.
+- Importação e exportação de dados.
 
 ## Como utilizar
 
-1. Descarrega os ficheiros todos
-2. Mantém todos os ficheiros na mesma pasta
-3. Abre o ficheiro `index.html` no navegador
-4. Configura o teu percurso escolar e começa a utilizar
+Não precisas de instalar ou descarregar nada.
 
-## Linguagens utilizadas
+Basta aceder a **[classio.pages.dev](https://classio.pages.dev)** e começar a utilizar.
 
-- HTML
-- CSS
-- JS
+## Tecnologias
 
-## Armazenamento
+- HTML5
+- CSS3
+- JavaScript
+
+## Privacidade
 
 Os dados são guardados localmente no navegador através de `localStorage`. Não são enviados para servidores externos.
 
-**Recomendação:** Exporta regularmente os teus dados para manter uma cópia de segurança.
-
----
-
-**Desenvolvido por Júlio Braga.**
+Recomenda-se a exportação regular dos dados para criar cópias de segurança.
